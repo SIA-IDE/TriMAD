@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td><img src="./demo/main_framework_diagram.jpg" width="100%"></td>
+    <td><img src="./demo/main_framework_diagram.png" width="100%"></td>
   </tr>
 </table>
 
